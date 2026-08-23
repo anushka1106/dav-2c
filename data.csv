@@ -1,0 +1,12 @@
+id,existing_column,another_column,category_column,numeric_column,column1,column2
+1,45,80,A,100,apple,red
+2,60,95,B,200,banana,yellow
+3,30,70,A,150,grape,purple
+4,75,85,C,250,orange,orange
+5,,90,B,300,mango,yellow
+6,55,,C,180,pear,green
+7,40,60,A,,kiwi,brown
+8,85,110,B,220,plum,purple
+9,95,70,C,270,cherry,red
+10,50,100,A,190,melon,green
+
